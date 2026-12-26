@@ -1,1 +1,12 @@
+# Secrets and local settings
 .env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments (folders only: the .venv file in this repo is the settings template)
+.venv/
+venv/

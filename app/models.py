@@ -9,6 +9,6 @@ class AnalyseModel(BaseModel):
 PARSER = PydanticOutputParser(pydantic_object=AnalyseModel)
 
 MESSAGE = {
-    True: "The email seems safe. But double-check before taking any action.",
-    False: "The email is likely a phishing attempt. Please review the analysis below for details."
+    False: "The email seems safe. But double-check before taking any action.",
+    True: "The email is likely a phishing attempt. Please review the analysis below for details."
 }
