@@ -74,7 +74,7 @@ async def assess(email_text: str) -> dict:
 
     message = MESSAGE[is_phishing['is_phishing']]
 
-    if is_phishing:
+    if is_phishing['is_phishing']:
         # analyze if phishing
         analysis_result = llm.analyse_email(email_text)
     else:
