@@ -1,4 +1,14 @@
-# CHS Case Comp Backend
+# Scam Check
+
+A Chrome extension that checks the email you are reading in Gmail. It says if the email looks like a scam, explains why, and highlights the suspicious places. It runs in the browser, with no server and no paid AI service.
+
+![A scam email with its warning, reasons and highlights](extension/docs/screenshot.png)
+
+**[Install it and see how it works](extension/README.md)**
+
+## Earlier backend
+
+The rest of this repository is an earlier version that sent emails to a language model. The extension does not use it, and it does not run in its current state.
 
 ### File Structure
 ```

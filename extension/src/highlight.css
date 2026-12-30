@@ -1,0 +1,21 @@
+/* Text is coloured with the CSS Custom Highlight API, which leaves the email itself unchanged. */
+::highlight(scam-check) {
+  background-color: #ffe08a;
+  color: #202124;
+}
+
+::highlight(scam-check-current) {
+  background-color: #b3261e;
+  color: #ffffff;
+}
+
+/* Links, the sender and attachments get an outline, because a link can be a picture. */
+.scam-check-mark {
+  outline: 2px solid #b3261e !important;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.scam-check-mark-current {
+  outline-width: 4px !important;
+}
