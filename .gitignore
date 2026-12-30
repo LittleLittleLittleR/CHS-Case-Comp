@@ -10,3 +10,6 @@ __pycache__/
 # Virtual environments (folders only: the .venv file in this repo is the settings template)
 .venv/
 venv/
+
+# Extension development tools
+node_modules/
